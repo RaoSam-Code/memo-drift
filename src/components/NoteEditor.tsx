@@ -28,6 +28,7 @@ export const NoteEditor: React.FC<NoteEditorProps> = ({
 
     useEffect(() => {
         if (isOpen) {
+            // eslint-disable-next-line
             setContent(initialContent);
             setStatus(initialStatus || 'Normal');
         }

@@ -36,7 +36,6 @@ export const NoteCard = forwardRef<HTMLDivElement, NoteCardProps>(({ note, onOpe
     return (
         <div
             ref={ref}
-            // @ts-ignore
             {...bind()}
             className={cx(
                 styles.card,

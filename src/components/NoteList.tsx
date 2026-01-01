@@ -18,15 +18,14 @@ export const NoteList: React.FC<NoteListProps> = ({ onOpenNote, onDeleteNote }) 
     const [notes, setNotes] = useState<Note[]>([]);
 
     useEffect(() => {
+        const loadNotes = async () => {
+            const allNotes = await notesStore.getAll();
+            // Sort by newest first
+            allNotes.sort((a, b) => b.createdAt - a.createdAt);
+            setNotes(allNotes);
+        };
         loadNotes();
     }, []);
-
-    const loadNotes = async () => {
-        const allNotes = await notesStore.getAll();
-        // Sort by newest first
-        allNotes.sort((a, b) => b.createdAt - a.createdAt);
-        setNotes(allNotes);
-    };
 
     return (
         <div className={styles.container}>

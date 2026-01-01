@@ -90,7 +90,7 @@ const SelectItem = React.forwardRef<HTMLDivElement, Select.SelectItemProps & { s
     ({ children, className, statusBgClass, ...props }, forwardedRef) => {
         return (
             <Select.Item
-                className={styles.item}
+                className={`${styles.item} ${className || ''}`}
                 {...props}
                 ref={forwardedRef}
             >
