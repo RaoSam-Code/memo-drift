@@ -2,6 +2,8 @@
 
 **Memory Drift** is a conceptual note-taking application where your thoughts don't just sit in a list—they drift, float, and interact in a dynamic physics-based environment.
 
+[**🚀 Live Demo**](https://RaoSam-Code.github.io/memo-drift/)
+
 ## ✨ Features
 
 - **Orbit View**: Experience your notes as floating bodies in a physics simulation. They drift vertically over time and respond to gentle random forces, simulating the drifting nature of memory.
@@ -31,7 +33,7 @@
 
 1. Clone the repository:
    ```bash
-   git clone <repository-url>
+   git clone https://github.com/RaoSam-Code/memo-drift.git
    cd memory-drift
    ```
 
