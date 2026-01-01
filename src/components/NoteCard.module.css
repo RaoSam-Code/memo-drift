@@ -1,0 +1,109 @@
+.card {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 220px;
+    height: 160px;
+    padding: 1.5rem;
+    border-radius: 1.5rem;
+    user-select: none;
+    touch-action: none;
+    cursor: grab;
+    transition: all 300ms ease;
+    text-align: left;
+
+    /* Glassmorphism */
+    background: rgba(38, 38, 38, 0.8);
+    /* neutral-800/80 */
+    backdrop-filter: blur(24px);
+    /* blur-xl */
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.25);
+    box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.05);
+    /* ring-1 ring-white/5 */
+}
+
+.card:active {
+    cursor: grabbing;
+    transform: scale(1.05);
+    box-shadow: 0 0 30px rgba(255, 255, 255, 0.1);
+    border-color: rgba(255, 255, 255, 0.3);
+}
+
+.pinned {
+    border-color: rgba(234, 179, 8, 0.5);
+    /* yellow-500/50 */
+    box-shadow: inset 0 0 0 1px rgba(234, 179, 8, 0.2);
+    /* ring-yellow-500/20 */
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    margin-bottom: 0.75rem;
+    opacity: 0.6;
+    pointer-events: none;
+}
+
+.headerLeft {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.date {
+    font-size: 10px;
+    font-weight: 500;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+    color: #a3a3a3;
+    /* neutral-400 */
+}
+
+.pinIcon {
+    color: #facc15;
+    /* yellow-400 */
+}
+
+.content {
+    display: -webkit-box;
+    -webkit-line-clamp: 4;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+    font-size: 0.875rem;
+    /* sm */
+    font-weight: 400;
+    color: rgba(255, 255, 255, 0.9);
+    line-height: 1.625;
+    /* relaxed */
+    pointer-events: none;
+    text-wrap: balance;
+    font-family: sans-serif;
+}
+
+/* Status Dots */
+.statusDot {
+    width: 0.5rem;
+    height: 0.5rem;
+    border-radius: 9999px;
+}
+
+.statusError {
+    background-color: #ef4444;
+    box-shadow: 0 0 8px rgba(239, 68, 68, 0.6);
+}
+
+.statusPending {
+    background-color: #14b8a6;
+    box-shadow: 0 0 8px rgba(20, 184, 166, 0.6);
+}
+
+.statusCanceled {
+    background-color: #9ca3af;
+}
+
+.statusReviewing {
+    background-color: #d946ef;
+    box-shadow: 0 0 8px rgba(217, 70, 239, 0.6);
+}

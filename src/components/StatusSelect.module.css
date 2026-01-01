@@ -1,0 +1,137 @@
+.trigger {
+    width: 100%;
+    display: inline-flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0.5rem 0.75rem;
+    font-size: 0.875rem;
+    line-height: 1.25rem;
+    color: #525252;
+    background-color: rgba(255, 255, 255, 0.05);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 0.5rem;
+    outline: none;
+    transition: background-color 150ms ease;
+    cursor: pointer;
+}
+
+.trigger:hover {
+    background-color: rgba(255, 255, 255, 0.1);
+}
+
+.trigger:focus {
+    box-shadow: 0 0 0 2px rgba(79, 70, 229, 0.5);
+}
+
+.valueContainer {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    color: white;
+}
+
+.label {
+    opacity: 0.7;
+}
+
+.dot {
+    width: 0.5rem;
+    height: 0.5rem;
+    border-radius: 9999px;
+}
+
+.itemLabel {
+    font-size: 0.875rem;
+}
+
+.icon {
+    color: #9ca3af;
+}
+
+.content {
+    width: var(--radix-select-trigger-width);
+    max-height: 16rem;
+    overflow: hidden;
+    background-color: #262626;
+    /* neutral-800 */
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 0.5rem;
+    box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+    font-size: 0.875rem;
+    z-index: 60;
+}
+
+.viewport {
+    padding: 0.25rem;
+}
+
+.item {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0.5rem 0.75rem;
+    color: #d4d4d4;
+    /* neutral-300 */
+    border-radius: 0.375rem;
+    cursor: pointer;
+    outline: none;
+    user-select: none;
+}
+
+.item[data-highlighted] {
+    background-color: rgba(255, 255, 255, 0.1);
+    color: white;
+}
+
+.itemTextContainer {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.checkIcon {
+    color: rgba(255, 255, 255, 0.7);
+}
+
+/* Dots colors mapping in JS or via global/module util classes? 
+   Let's define specific color utility classes here for the dots usage inside StatusSelect 
+*/
+.bgBlue600 {
+    background-color: #2563eb;
+}
+
+.bgRed600 {
+    background-color: #dc2626;
+}
+
+.bgTeal600 {
+    background-color: #0d9488;
+}
+
+.bgGray300 {
+    background-color: #d1d5db;
+}
+
+.bgFuchsia600 {
+    background-color: #c026d3;
+}
+
+.textBlue600 {
+    color: #2563eb;
+}
+
+.textRed600 {
+    color: #dc2626;
+}
+
+.textTeal600 {
+    color: #0d9488;
+}
+
+.textGray600 {
+    color: #4b5563;
+}
+
+.textFuchsia600 {
+    color: #c026d3;
+}

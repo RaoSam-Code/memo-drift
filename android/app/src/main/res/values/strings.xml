@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">MemoryDrift</string>
+    <string name="title_activity_main">MemoryDrift</string>
+    <string name="package_name">com.memorydrift.app</string>
+    <string name="custom_url_scheme">com.memorydrift.app</string>
+</resources>
